@@ -2,7 +2,7 @@ plugins {
     id 'net.fabricmc.fabric-loom' version '1.19-SNAPSHOT'
 }
 group = 'companions'
-version = '0.2.1'
+version = '0.3.0'
 repositories { maven { url = 'https://maven.fabricmc.net/' } }
 dependencies {
     minecraft 'com.mojang:minecraft:26.4'

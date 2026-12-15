@@ -68,7 +68,8 @@ public final class Companions implements ModInitializer {
             a.setPermanentlyInvulnerable(true);
             a.addTag(tag(k));
             a.setCustomName(Component.literal(name(k)).withStyle(k==Kind.FISH ?
-                net.minecraft.ChatFormatting.AQUA : net.minecraft.ChatFormatting.LIGHT_PURPLE));
+                net.minecraft.ChatFormatting.AQUA : net.minecraft.ChatFormatting.LIGHT_PURPLE)
+                .withStyle(style -> style.withInsertion(tag(k))));
             a.setCustomNameVisible(true);
         }
         Vec3 v=landing(world,p,a,k);

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "companions.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["AllayAppearanceMixin", "AllayAppearanceMixin$ModelSelection", "RendererModelAccess"],
+  "injectors": {"defaultRequire": 1}
+}
