@@ -41,7 +41,7 @@ abstract class AllayAppearanceMixin {
         }
         ((FabricRenderState) state).setData(KIND, kind);
         if (kind != null && state.nameTagAttachment != null) {
-            state.nameTagAttachment = state.nameTagAttachment.add(0, .27, 0);
+            state.nameTagAttachment = state.nameTagAttachment.add(0, .64, 0);
         }
     }
 
