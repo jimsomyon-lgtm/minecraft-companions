@@ -24,7 +24,8 @@ final class CompanionSave extends SavedData {
 
     private static final Codec<CompanionSave> CODEC = RecordCodecBuilder.create(builder -> builder.group(
         ENTRY.optionalFieldOf("fish").forGetter(save -> Optional.ofNullable(save.find(CompanionRoster.Kind.FISH))),
-        ENTRY.optionalFieldOf("dragon").forGetter(save -> Optional.ofNullable(save.find(CompanionRoster.Kind.DRAGON)))
+        ENTRY.optionalFieldOf("dragon").forGetter(save -> Optional.ofNullable(save.find(CompanionRoster.Kind.DRAGON))),
+        ENTRY.optionalFieldOf("mimi").forGetter(save -> Optional.ofNullable(save.find(CompanionRoster.Kind.MIMI)))
     ).apply(builder, CompanionSave::new));
 
     private static final SavedDataType<CompanionSave> TYPE = new SavedDataType<>(
@@ -34,7 +35,8 @@ final class CompanionSave extends SavedData {
 
     private CompanionSave() {}
 
-    private CompanionSave(Optional<CompanionRoster.Entry> fish, Optional<CompanionRoster.Entry> dragon) {
+    private CompanionSave(Optional<CompanionRoster.Entry> fish, Optional<CompanionRoster.Entry> dragon, Optional<CompanionRoster.Entry> mimi) {
+        mimi.ifPresent(entry -> roster.register(CompanionRoster.Kind.MIMI, entry));
         fish.ifPresent(entry -> roster.register(CompanionRoster.Kind.FISH, entry));
         dragon.ifPresent(entry -> roster.register(CompanionRoster.Kind.DRAGON, entry));
     }

@@ -1,0 +1,268 @@
+{
+  "dragon.order": {
+    "subtitle": "subtitles.companions.dragon.order",
+    "sounds": [
+      {
+        "name": "companions:voice/dragon/order_1",
+        "stream": false
+      },
+      {
+        "name": "companions:voice/dragon/order_2",
+        "stream": false
+      }
+    ]
+  },
+  "dragon.work_done": {
+    "subtitle": "subtitles.companions.dragon.work_done",
+    "sounds": [
+      {
+        "name": "companions:voice/dragon/work_done_1",
+        "stream": false
+      }
+    ]
+  },
+  "dragon.follow": {
+    "subtitle": "subtitles.companions.dragon.follow",
+    "sounds": [
+      {
+        "name": "companions:voice/dragon/follow",
+        "stream": false
+      }
+    ]
+  },
+  "dragon.stay": {
+    "subtitle": "subtitles.companions.dragon.stay",
+    "sounds": [
+      {
+        "name": "companions:voice/dragon/stay",
+        "stream": false
+      }
+    ]
+  },
+  "dragon.combat": {
+    "subtitle": "subtitles.companions.dragon.combat",
+    "sounds": [
+      {
+        "name": "companions:voice/dragon/combat",
+        "stream": false
+      }
+    ]
+  },
+  "dragon.hurt": {
+    "subtitle": "subtitles.companions.dragon.hurt",
+    "sounds": [
+      {
+        "name": "companions:voice/dragon/hurt",
+        "stream": false
+      }
+    ]
+  },
+  "dragon.bag": {
+    "subtitle": "subtitles.companions.dragon.bag",
+    "sounds": [
+      {
+        "name": "companions:voice/dragon/bag",
+        "stream": false
+      }
+    ]
+  },
+  "dragon.interact": {
+    "subtitle": "subtitles.companions.dragon.interact",
+    "sounds": [
+      {
+        "name": "companions:voice/dragon/interact",
+        "stream": false
+      }
+    ]
+  },
+  "dragon.idle": {
+    "subtitle": "subtitles.companions.dragon.idle",
+    "sounds": [
+      {
+        "name": "companions:voice/dragon/idle_1",
+        "stream": false
+      },
+      {
+        "name": "companions:voice/dragon/idle_2",
+        "stream": false
+      }
+    ]
+  },
+  "mimi.order": {
+    "subtitle": "subtitles.companions.mimi.order",
+    "sounds": [
+      {
+        "name": "companions:voice/mimi/order_1",
+        "stream": false
+      },
+      {
+        "name": "companions:voice/mimi/order_2",
+        "stream": false
+      }
+    ]
+  },
+  "mimi.work_done": {
+    "subtitle": "subtitles.companions.mimi.work_done",
+    "sounds": [
+      {
+        "name": "companions:voice/mimi/work_done_1",
+        "stream": false
+      },
+      {
+        "name": "companions:voice/mimi/work_done_2",
+        "stream": false
+      }
+    ]
+  },
+  "mimi.stay": {
+    "subtitle": "subtitles.companions.mimi.stay",
+    "sounds": [
+      {
+        "name": "companions:voice/mimi/stay",
+        "stream": false
+      }
+    ]
+  },
+  "mimi.combat": {
+    "subtitle": "subtitles.companions.mimi.combat",
+    "sounds": [
+      {
+        "name": "companions:voice/mimi/combat",
+        "stream": false
+      }
+    ]
+  },
+  "mimi.hurt": {
+    "subtitle": "subtitles.companions.mimi.hurt",
+    "sounds": [
+      {
+        "name": "companions:voice/mimi/hurt",
+        "stream": false
+      }
+    ]
+  },
+  "mimi.bag": {
+    "subtitle": "subtitles.companions.mimi.bag",
+    "sounds": [
+      {
+        "name": "companions:voice/mimi/bag",
+        "stream": false
+      }
+    ]
+  },
+  "mimi.interact": {
+    "subtitle": "subtitles.companions.mimi.interact",
+    "sounds": [
+      {
+        "name": "companions:voice/mimi/interact",
+        "stream": false
+      }
+    ]
+  },
+  "mimi.idle": {
+    "subtitle": "subtitles.companions.mimi.idle",
+    "sounds": [
+      {
+        "name": "companions:voice/mimi/idle_1",
+        "stream": false
+      },
+      {
+        "name": "companions:voice/mimi/idle_2",
+        "stream": false
+      }
+    ]
+  },
+  "fish.order": {
+    "subtitle": "subtitles.companions.fish.order",
+    "sounds": [
+      {
+        "name": "companions:voice/fish/order_1",
+        "stream": false
+      },
+      {
+        "name": "companions:voice/fish/order_2",
+        "stream": false
+      }
+    ]
+  },
+  "fish.work_done": {
+    "subtitle": "subtitles.companions.fish.work_done",
+    "sounds": [
+      {
+        "name": "companions:voice/fish/work_done_1",
+        "stream": false
+      },
+      {
+        "name": "companions:voice/fish/work_done_2",
+        "stream": false
+      }
+    ]
+  },
+  "fish.follow": {
+    "subtitle": "subtitles.companions.fish.follow",
+    "sounds": [
+      {
+        "name": "companions:voice/fish/follow",
+        "stream": false
+      }
+    ]
+  },
+  "fish.stay": {
+    "subtitle": "subtitles.companions.fish.stay",
+    "sounds": [
+      {
+        "name": "companions:voice/fish/stay",
+        "stream": false
+      }
+    ]
+  },
+  "fish.combat": {
+    "subtitle": "subtitles.companions.fish.combat",
+    "sounds": [
+      {
+        "name": "companions:voice/fish/combat",
+        "stream": false
+      }
+    ]
+  },
+  "fish.hurt": {
+    "subtitle": "subtitles.companions.fish.hurt",
+    "sounds": [
+      {
+        "name": "companions:voice/fish/hurt",
+        "stream": false
+      }
+    ]
+  },
+  "fish.bag": {
+    "subtitle": "subtitles.companions.fish.bag",
+    "sounds": [
+      {
+        "name": "companions:voice/fish/bag",
+        "stream": false
+      }
+    ]
+  },
+  "fish.interact": {
+    "subtitle": "subtitles.companions.fish.interact",
+    "sounds": [
+      {
+        "name": "companions:voice/fish/interact",
+        "stream": false
+      }
+    ]
+  },
+  "fish.idle": {
+    "subtitle": "subtitles.companions.fish.idle",
+    "sounds": [
+      {
+        "name": "companions:voice/fish/idle_1",
+        "stream": false
+      },
+      {
+        "name": "companions:voice/fish/idle_2",
+        "stream": false
+      }
+    ]
+  }
+}

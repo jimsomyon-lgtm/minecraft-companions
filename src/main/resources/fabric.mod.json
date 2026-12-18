@@ -1,1 +1,6 @@
-{"schemaVersion":1,"id":"companions","version":"0.3.1","name":"Fish and Dragon Companions","entrypoints":{"main":["companions.Companions"]},"mixins":[{"config":"companions.mixins.json","environment":"client"}],"depends":{"minecraft":"26.4","java":">=25","fabricloader":">=0.20.1","fabric-api":"*"}}
+{"schemaVersion":1,"id":"companions","version":"0.38.2","name":"Three Sisters Companions","entrypoints":{"client":["companions.client.CompanionKeys"],"main":["companions.Companions"]},"mixins":["companion-bags.mixins.json",{"config":"companions.mixins.json","environment":"client"}],"depends":{"minecraft":"26.4","java":">=25","fabricloader":">=0.20.1","fabric-api":"*"}}
+
+
+
+
+

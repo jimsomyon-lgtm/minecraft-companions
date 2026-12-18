@@ -1,0 +1,1 @@
+{"required":true,"package":"companions.mixin","compatibilityLevel":"JAVA_25","mixins":["PickupAccess","PlacedBlockMixin","GuardShieldMixin","GuardArrowMixin","AttackFocusMixin","DepotMarkMixin"],"injectors":{"defaultRequire":1}}

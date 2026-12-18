@@ -5,7 +5,7 @@ import java.util.Map;
 import java.util.UUID;
 
 final class CompanionRoster {
-    enum Kind { FISH, DRAGON }
+    enum Kind { FISH, DRAGON, MIMI }
     enum Mode { FOLLOW, STAY }
 
     record Entry(UUID entity, UUID owner, Mode mode,
